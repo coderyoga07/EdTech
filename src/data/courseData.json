@@ -1,0 +1,78 @@
+{
+  "course": {
+    "id": "c_001",
+    "title": "JEE Main 2027 Foundation",
+    "modules": [
+      {
+        "id": "m_001",
+        "title": "Physics",
+        "chapters": [
+          {
+            "id": "ch_001",
+            "title": "Kinematics",
+            "topics": [
+              {
+                "id": "t_001",
+                "title": "L1: Distance and Displacement",
+                "type": "video",
+                "videoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+                "duration": "45:00"
+              },
+              {
+                "id": "t_002",
+                "title": "L1: Class Notes",
+                "type": "notes",
+                "contentUrl": "/mock-data/notes_kinematics_l1.pdf"
+              },
+              {
+                "id": "t_003",
+                "title": "DPP 1: Kinematics",
+                "type": "quiz",
+                "questions": [
+                  {
+                    "id": "q_1",
+                    "text": "What is the unit of distance?",
+                    "options": ["Meter", "Second", "Kilogram", "Newton"],
+                    "correctAnswerIndex": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "ch_002",
+            "title": "Laws of Motion",
+            "topics": [
+              {
+                "id": "t_004",
+                "title": "L1: Newton's First Law",
+                "type": "video",
+                "videoUrl": "https://www.youtube.com/watch?v=kKKM8Y-u7ds",
+                "duration": "50:00"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "m_002",
+        "title": "Chemistry",
+        "chapters": [
+          {
+            "id": "ch_003",
+            "title": "Atomic Structure",
+            "topics": [
+              {
+                "id": "t_005",
+                "title": "L1: Discovery of Electron",
+                "type": "video",
+                "videoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+                "duration": "40:00"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
